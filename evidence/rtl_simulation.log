@@ -1,0 +1,3 @@
+RTL simulation tool check
+NOT RUN: Icarus Verilog (iverilog/vvp) is not available on PATH.
+run_rtl.sh exit code: 2

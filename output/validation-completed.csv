@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,evidence/python_validation.log: T08; output/all_case_results.csv: T08
+T02,Missing or empty input,Missing input: input_a,Missing input: input_a,PASS,evidence/python_validation.log: SYN_MISSING; tests/synthetic-inputs.csv
+T03,Constraint violation,Constraint violation: input_a='2'; expected 0 or 1,Constraint violation: input_a='2'; expected 0 or 1,PASS,evidence/python_validation.log: SYN_RANGE; tests/synthetic-inputs.csv
